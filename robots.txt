@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yasinameen5700-creator.github.io/MAWAN_MOBILE_RELEASES/sitemap.xml
